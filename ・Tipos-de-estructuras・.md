@@ -1,31 +1,17 @@
-**・Masivas**
+**・Fijas**
 
-Grandes bloques de material macizo, sin dejar apenas hueco. Los elementos que las componen trabajan a compresión. Ej: pirámide, un castillo, pedestal de una estatua.
+Como el peso propio de un puente, que siempre actúa sobre los cuerpos; o variables,
+como el viento que no siempre actúa sobre los objetos.
+Serian aquellas que por el contrario no pueden sufrir desplazamientos, o estos son mínimos. Son por ejemplo los pilares, torretas, vigas, puentes.
 
-**・Abovedadas**
+**・Naturales**
 
-Arcos, bóvedas, cúpulas. Sus elementos trabajan a compresión. Su principal finalidad es la de cubrir un espacio, entre dos muros en el caso de las bóvedas o entre 4 o más en el de las cúpulas.  Ej: acueducto, iglú, etc.
+Son aquellas que se han formado sin intervención del ser humano. Están presentes en los seres vivos, en sus construcciones, o son el resultado de procesos geológicos. Así, la concha de un molusco, el nido de un pájaro o una cueva son estructuras naturales.
+(creadas por la naturaleza como el esqueleto, las
+cuevas, los barrancos, etc.)
 
-**・Entramadas**
+**・Artificiales** 
 
- Emparrillado de materiales. Ej: forjado de hormigón, armado, vías del tren, etc).
-
-**・Trianguladas o de barras**
-
-Normalmente metálicas o de madera
-
-**・Colgantes**
-
-Usan cables de los que cuelgan estructuras. Ej: tirantes de puentes, puentes colgantes, cuerda para hacer puenting, etc)
-
-**・Laminares**
-
-En forma de carcasa, láminas, planchas, paneles… Ej: funda rígida de las gafas, carcasa de un ordenador, etc.
-
-**・Neumáticas**
-
-Estructuras con aire dentro que adoptan una determinada forma. Ej: un balón de playa, neumático, etc.
-
-**・Geodésicas**
-
-Triángulos y polígonos que componen la superficie de una esfera o semiesfera
+Son aquellas elaboradas por el hombre para satisfacer una necesidad, por ejemplo los puentes, los edificios y en general en todas las construcciones realizadas por el ser humano. Tienen formas diferentes, atendiendo a su función y su tipo de fuerza que actúen sobre ellas.
+(creadas por el hombre como las viviendas, los
+vehículos, las carreteras, los aviones, etc.)
